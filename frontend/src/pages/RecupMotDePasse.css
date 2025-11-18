@@ -1,0 +1,43 @@
+/* 🔹 Style du formulaire de récupération */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px #4f46e5;
+}
+
+form button {
+  padding: 12px;
+  font-size: 16px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #4338ca;
+  transform: scale(1.03);
+}
+
+form button:active {
+  transform: scale(0.98);
+}
